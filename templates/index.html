@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALL MANGA</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <header>
+        <img src="images/Logo.svg" alt="Лого сайта" width="140" height="50">
+        <nav><a href="index.html">Каталог</a></nav>
+    </header>
+    <div class="container">
+        <main class="content">
+            <div class="search-content">
+                <input type="text" id="search-input" placeholder="Поиск...">
+                <button id="search" class="button-search">Поиск</button>
+            </div>
+            <div class="catalog" id="catalog"></div>
+        </main>
+        <aside class="sidebar">
+            <h3>Сортировать</h3>
+            <div class="checkbox-container">
+                <label><input type="radio" class="radio" name="browser" id="year" value="year">Год выхода:</label>
+                <label><input type="radio" class="radio" name="browser" id="rating" value="rating">Рейтинг:</label>
+                <label><input type="radio" class="radio" name="browser" id="popular" value="popular">Популярность</label>
+            </div>
+        
+            <h3>Фильтр</h3>
+            <label>Жанры</label>
+            <select id="genres"><option>Выбрать...</option></select>
+            <label>Теги</label>
+            <select id="tags"><option>Выбрать...</option></select>
+        
+            <h3>Возрастной рейтинг</h3>
+            <div class="checkbox-group">
+                <label><input type="checkbox" name="age" value="6"> +6</label>
+                <label><input type="checkbox" name="age" value="12"> +12</label>
+                <label><input type="checkbox" name="age" value="16"> +16</label>
+                <label><input type="checkbox" name="age" value="18"> +18</label>
+            </div>
+        
+            <h3>Тип</h3>
+            <div class="checkbox-group">
+                <label><input type="checkbox" name="type" value="manga"> Манга</label>
+                <label><input type="checkbox" name="type" value="manhwa"> Манхва</label>
+                <label><input type="checkbox" name="type" value="manhua"> Маньхуа</label>
+                <label><input type="checkbox" name="type" value="rumanga"> Руманга</label>
+            </div>
+        
+            <h3>Статус тайтла</h3>
+            <div class="checkbox-group">
+                <label><input type="checkbox" name="status" value="ongoing"> Онгоинг</label>
+                <label><input type="checkbox" name="status" value="announcement"> Анонс</label>
+                <label><input type="checkbox" name="status" value="completed"> Завершен</label>
+                <label><input type="checkbox" name="status" value="discontinued"> Прекращен</label>
+                <label><input type="checkbox" name="status" value="paused"> Приостановлен</label>
+            </div>
+            <div class="button-container">
+                <button id="applyFilters" class="button button-apply">Применить</button>
+                <button id="resetFilters" class="button button-reset">Сбросить</button>
+            </div>
+        </aside>
+    </div>
+    <script src="scripts/index.js"></script>
+</body>
+</html>
